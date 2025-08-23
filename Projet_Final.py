@@ -14,7 +14,7 @@ with open("style.css") as f:
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv("donnees_ventes_etudiants.csv")
+    df = pd.read_csv("donnees_ventes_etudiants.csv", dtype=str)
     
     df['order_date'] = pd.to_datetime(df['order_date'], errors='coerce')
     
